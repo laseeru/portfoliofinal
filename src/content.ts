@@ -72,7 +72,7 @@ export const implementationStudy = {
     },
     {
       label: "Outcome",
-      body: "Presented at the Jornada Científica Estudiantil (2025) and at the Youth Vision Assembly in Amsterdam (2025). The findings informed faculty discussions about adding an AI in Healthcare course to the medical curriculum.",
+      body: "Presented at the Jornada Científica Estudiantil (2025), where it received a Mention, and recognised with the Relevant Project award at the Julio Trigo López Hospital's scientific conference (2025). The proposal grew into the faculty's three-year R&D project on AI in medical training and care (2026–2028), whose plan includes designing a course on AI.",
     },
   ] satisfies CaseStudyRow[],
 };

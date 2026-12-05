@@ -184,6 +184,11 @@ const Index = () => {
           <div className="mb-8 flex flex-wrap gap-x-6 gap-y-2">
             <ExternalLink href={medestudia.url}>Visit MedEstudia</ExternalLink>
             <ExternalLink href={medestudia.source}>Source code</ExternalLink>
+            {medestudia.videos.map((v) => (
+              <ExternalLink key={v.url} href={v.url}>
+                {v.label}
+              </ExternalLink>
+            ))}
           </div>
 
           <figure className="mb-10 grid gap-4 sm:grid-cols-2">
@@ -356,9 +361,10 @@ const Index = () => {
                 <p className="font-medium text-foreground">{r.title}</p>
                 <p className="text-sm text-muted-foreground">{r.issuer}</p>
               </div>
-              {r.certificate && (
-                <div className="sm:pt-0.5">
-                  <CertificateDialog title={r.title} src={r.certificate.src} alt={r.certificate.alt} />
+              {(r.certificate || r.link) && (
+                <div className="flex flex-wrap items-center gap-x-5 gap-y-1 sm:pt-0.5">
+                  {r.certificate && <CertificateDialog title={r.title} src={r.certificate.src} alt={r.certificate.alt} />}
+                  {r.link && <ExternalLink href={r.link.url}>{r.link.label}</ExternalLink>}
                 </div>
               )}
             </li>

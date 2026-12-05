@@ -102,6 +102,10 @@ export const medestudia = {
   meta: "Founder and developer · 2025",
   url: "https://medestudia-v2.vercel.app/",
   source: "https://github.com/laseeru/medestudia-v2",
+  videos: [
+    { label: "Watch my pitch (5 min)", url: "https://www.youtube.com/watch?v=RzcTpx6E5kc" },
+    { label: "Final presentation (Cao Lab, 1:10:10)", url: "https://www.youtube.com/watch?v=djo-lF3lU44&t=4210s" },
+  ],
   rows: [
     {
       label: "Problem",
@@ -282,6 +286,7 @@ export const recognition: {
   title: string;
   issuer: string;
   certificate?: { src: string; alt: string };
+  link?: { label: string; url: string };
 }[] = [
   { year: "2026", title: "Título de Oro (Summa Cum Laude)", issuer: "Universidad de Ciencias Médicas de La Habana" },
   {
@@ -292,6 +297,7 @@ export const recognition: {
       src: "/certificates/monash-certificate.jpg",
       alt: "Certificate of Excellence for 3rd place in the Monash Global Medical AI Challenge 2025",
     },
+    link: { label: "Event page", url: "https://monash-ai-challenge.notion.site/" },
   },
   { year: "2025", title: "Honorable Mention, Jornada Científica Estudiantil", issuer: "Universidad de Ciencias Médicas de La Habana" },
   {

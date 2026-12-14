@@ -8,6 +8,7 @@ import ContactForm from "@/components/ContactForm";
 import {
   CV_URL,
   courses,
+  benchmarkAudit,
   education,
   experience,
   gmdcai,
@@ -158,9 +159,17 @@ const Index = () => {
         id="research"
         index="02"
         title="Research"
-        intro="My research asks what it takes for AI to be adopted responsibly in health systems with limited infrastructure, and what medical education needs in order to prepare for it."
+        intro="My research asks how clinical AI should be evaluated beyond its final answers, and what it takes for AI to be adopted responsibly in health systems with limited infrastructure."
       >
-        <article aria-labelledby="study-implementation">
+        <article aria-labelledby="study-audit">
+          <StudyHeading id="study-audit" title={benchmarkAudit.title} meta={benchmarkAudit.meta} />
+          <div className="mb-8 flex flex-wrap gap-x-6 gap-y-2">
+            <ExternalLink href={benchmarkAudit.source}>Code and findings</ExternalLink>
+          </div>
+          <CaseStudy rows={benchmarkAudit.rows} />
+        </article>
+
+        <article aria-labelledby="study-implementation" className="mt-20">
           <StudyHeading id="study-implementation" title={implementationStudy.title} meta={implementationStudy.meta} />
           <CaseStudy rows={implementationStudy.rows} />
         </article>
@@ -218,6 +227,9 @@ const Index = () => {
 
         <article aria-labelledby="project-gmdcai" className="mt-20">
           <StudyHeading id="project-gmdcai" title={gmdcai.title} meta={gmdcai.meta} subtitle={gmdcai.subtitle} />
+          <div className="mb-8 flex flex-wrap gap-x-6 gap-y-2">
+            <ExternalLink href={gmdcai.url}>Visit Lucid Prep</ExternalLink>
+          </div>
           <CaseStudy rows={gmdcai.rows} />
         </article>
       </Section>

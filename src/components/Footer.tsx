@@ -22,6 +22,11 @@ const Footer = () => (
             GitHub
           </a>
         </li>
+        <li>
+          <a className="link" href={profile.orcid} target="_blank" rel="noopener noreferrer">
+            ORCID
+          </a>
+        </li>
       </ul>
     </div>
   </footer>

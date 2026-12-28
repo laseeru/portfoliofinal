@@ -13,11 +13,12 @@ export const profile = {
   tagline: "Medicine × Artificial Intelligence × Health Systems",
   summary:
     "Doctor of Medicine working at the intersection of clinical medicine, artificial intelligence, and digital health, with a particular interest in responsible AI implementation in resource-constrained health systems.",
-  location: "Havana, Cuba",
+  location: "Accra, Ghana",
   origin: "Tamale, Ghana",
   email: "blaseeru@gmail.com",
   linkedin: "https://www.linkedin.com/in/blaseeru/",
   github: "https://github.com/laseeru",
+  orcid: "https://orcid.org/0009-0003-9109-7388",
 };
 
 export const heroFacts = [
@@ -172,7 +173,7 @@ export const medestudia = {
 export const gmdcai = {
   title: "Lucid Prep",
   subtitle: "Exam-practice app for the Ghana Medical and Dental Council registration examination",
-  meta: "Sole developer · Aug 2025 – present",
+  meta: "Sole developer · Aug–Sep 2025; Nov 2026 – present",
   url: "https://lucidprep.app",
   rows: [
     {

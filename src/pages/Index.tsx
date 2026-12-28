@@ -406,6 +406,7 @@ const Index = () => {
               <dd className="mt-1 flex flex-wrap gap-x-6 gap-y-1">
                 <ExternalLink href={profile.linkedin}>LinkedIn</ExternalLink>
                 <ExternalLink href={profile.github}>GitHub</ExternalLink>
+                <ExternalLink href={profile.orcid}>ORCID</ExternalLink>
               </dd>
             </div>
             <div>

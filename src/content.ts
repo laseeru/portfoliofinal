@@ -275,7 +275,7 @@ export const education = [
   {
     degree: "Doctor of Medicine (MD)",
     org: "Universidad de Ciencias Médicas de La Habana, Havana, Cuba",
-    period: "Mar 2020 – Jul 2026",
+    period: "Sep 2020 – Jul 2026",
     note: "GPA 4.8 / 5.0 · Título de Oro (Summa Cum Laude)",
   },
   {
@@ -317,10 +317,10 @@ export const skills = [
 ];
 
 export const languages = [
-  { name: "English", level: "Fluent" },
+  { name: "English", level: "Native" },
+  { name: "Spanish", level: "Full professional" },
   { name: "Dagbani", level: "Native" },
-  { name: "Spanish", level: "Advanced professional" },
-  { name: "Arabic", level: "Beginner" },
+  { name: "Gonja", level: "Native" },
 ];
 
 export const recognition: {
